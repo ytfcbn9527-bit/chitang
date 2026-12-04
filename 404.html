@@ -1,12 +1,36 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><title>打开作品集</title></head><body>
-<p>正在返回作品集的口令入口。</p>
-<script>
-const path = location.pathname;
-const marker = path.lastIndexOf('/view/');
-const parts = path.split('/');
-const root = marker >= 0 ? path.slice(0, marker + 1) : (parts.length > 2 ? '/' + parts[1] + '/' : '/');
-const target = new URL(root, location.origin);
-const page = marker >= 0 ? path.slice(marker + 6).split('/').slice(1).join('/') : parts[parts.length - 1];
-if (/^[\w-]+\.html$/.test(page) && page !== '404.html') target.searchParams.set('case', page);
-location.replace(target.href);
-</script></body></html>
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <title>页面未找到 · 许驰作品集</title>
+  <style>
+    body { margin: 0; color: #25292f; font: 1rem/1.65 system-ui, sans-serif; }
+    main { max-width: 35rem; margin: 18vh auto; padding: 0 1.5rem; }
+    h1 { font-size: 1.7rem; }
+    a { color: #2869ac; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>页面未找到</h1>
+    <p>可以从作品集首页重新选择项目。</p>
+    <a href="/chitang/">返回作品集首页</a>
+  </main>
+  <script>
+    const home = document.querySelector('a').pathname;
+    if (location.pathname.startsWith(home)) {
+      const path = location.pathname.slice(home.length);
+      const legacy = /^view\/[a-f0-9]{32}(?:\/(?:([a-z0-9_-]+)(?:\.html)?)?)?$/i.exec(path);
+      const short = /^([a-z0-9_-]+)\/?$/i.exec(path);
+      if (legacy || short) {
+        const name = legacy ? legacy[1] : short[1];
+        const page = !name || name === 'index' || name === '404' ? '' : name + '.html';
+        location.replace(home + page + location.hash);
+      }
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cocos 移动端项目 · 许驰</title>
+<meta name="description" content="逸趣网络 Cocos 移动端项目，收录活动界面、会员体系、葡语运营横幅和商店宣传图。">
+<link rel="stylesheet" href="typography.css">
+<link rel="stylesheet" href="casebook.css">
+<style>
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 20px; }
+body { margin: 0; color: #424a45; background: #fff; font: 16px/1.65 Inter,"PingFang SC",sans-serif; }
+body > nav,main,footer { max-width: 1050px; margin: auto; padding-inline: 30px; }
+body > nav { display: flex; align-items: center; gap: 24px; height: 72px; border-bottom: 1px solid #ddd; }
+body > nav strong { margin-right: auto; }
+a { color: inherit; text-underline-offset: .25em; }
+body > nav a { text-decoration: none; }
+a:hover { color: #36675b; }
+footer { padding-block: 24px 50px; }
+.casebook .case-heading h1 { color: #292929; }
+.cocos-case .spread h2 { color: #3277c5; }
+.case-chapters { display: flex; gap: 10px 24px; flex-wrap: wrap; padding: 11px 0; border-top: 1px solid #dfe5e1; }
+.cocos-case .spread { padding-block: 32px; }
+.cocos-plates { align-items: start; gap: 20px 16px; }
+.cocos-plates figure { min-width: 0; }
+.cocos-plates figure a { display: grid; place-items: center; overflow: hidden; border-radius: 8px; cursor: zoom-in; background: #f1f2f1; }
+.cocos-plates img { display: block; width: 100%; height: auto; }
+.cocos-plates figcaption { font-size: 14px; line-height: 1.5; color: #44534a; }
+.screens { grid-template-columns: repeat(4,minmax(0,1fr)); }
+.screens a { aspect-ratio: 750/1334; }
+.screens img { width: 100%; height: 100%; max-height: 100%; object-fit: contain; min-height: 0; }
+.banners { grid-template-columns: repeat(3,minmax(0,1fr)); }
+.store { grid-template-columns: repeat(5,minmax(0,1fr)); }
+.cocos-case h3 { margin: 18px 0 10px; font-size: 18px; color: #293c30; }
+.ui-drawer { border-top: 1px solid #dfe5e1; }
+.ui-drawer:first-of-type { margin-top: 24px; }
+.ui-drawer > summary { padding: 13px 0; cursor: pointer; }
+.ui-drawer > summary small { font-size: 14px; margin-left: .7em; color: #626e67; font-weight: 400; }
+.ui-drawer .plates { margin: 4px 0 20px; }
+.cocos-case .case-end { padding-top: 18px; border-top: 1px solid #dfe5e1; }
+@media(max-width:700px) {
+ body > nav,main,footer { padding-inline: 20px; }
+ body > nav { gap: 14px; font-size: 14px; }
+ .screens,.store { grid-template-columns: repeat(2,minmax(0,1fr)); }
+ .banners { grid-template-columns: repeat(2,minmax(0,1fr)); }
+ .cocos-plates { gap: 16px 10px; }
+}
+@media(max-width:460px) { .banners {grid-template-columns: 1fr;} }
+@media(prefers-reduced-motion:reduce) { html {scroll-behavior: auto;} }
+</style>
+</head>
+<body>
+<nav><strong><a href="index.html">许驰 / Portfolio</a></strong><a href="index.html#work">作品</a><a href="index.html#career">履历</a><a href="index.html#contact">联系</a></nav>
+<main class="portfolio-page casebook cocos-case">
+<header class="case-intro">
+<a class="backlink" href="index.html#yiqu-projects">返回逸趣网络作品</a>
+<div class="case-heading"><p class="byline">逸趣网络 <i>/</i> 主美</p>
+<h1>Cocos 移动端项目</h1>
+<p class="dek">为巴西市场设计的移动端活动界面与推广视觉，从游戏内的任务、会员权益和奖励反馈，延伸到葡语活动横幅与商店宣传图。</p></div>
+</header>
+<nav class="case-chapters" aria-label="项目章节"><a href="#interface">游戏界面</a><a href="#banners">活动 Banner</a><a href="#store">商店宣传图</a></nav>
+<section class="spread" id="interface">
+<h2>游戏界面</h2>
+<h3>集字转盘</h3>
+<div class="plates cocos-plates screens">
+  <figure>
+    <a href="media/w039.webp" aria-label="放大查看集字转盘 · 紫色主题"><img src="media/w080.webp" width="460" height="820" alt="集字转盘 · 紫色主题" loading="lazy" decoding="async"></a>
+    <figcaption>集字转盘 · 紫色主题</figcaption>
+  </figure>
+  <figure>
+    <a href="media/w040.webp" aria-label="放大查看集字转盘 · 蓝色主题"><img src="media/w081.webp" width="460" height="820" alt="集字转盘 · 蓝色主题" loading="lazy" decoding="async"></a>
+    <figcaption>集字转盘 · 蓝色主题</figcaption>
+  </figure>
+  <figure>
+    <a href="media/w041.webp" aria-label="放大查看集字转盘 · 金色主题"><img src="media/w082.webp" width="460" height="820" alt="集字转盘 · 金色主题" loading="lazy" decoding="async"></a>
+    <figcaption>集字转盘 · 金色主题</figcaption>
+  </figure>
+  <figure>
+    <a href="media/w042.webp" aria-label="放大查看集字转盘 · 获奖反馈"><img src="media/w083.webp" width="460" height="820" alt="集字转盘 · 获奖反馈" loading="lazy" decoding="async"></a>
+    <figcaption>集字转盘 · 获奖反馈</figcaption>
+  </figure>
+</div>
+<details class="ui-drawer"><summary>宝箱与限时任务<small>5 张</small></summary>
+<div class="plates cocos-plates screens">
+  <figure>
+    <a href="media/w026.webp" aria-label="放大查看30 日宝箱 · 活动首页"><img src="media/w067.webp" width="460" height="818" alt="30 日宝箱 · 活动首页" loading="lazy" decoding="async"></a>
+    <figcaption>30 日宝箱 · 活动首页</figcaption>
+  </figure>
+  <figure>
+    <a href="media/w027.webp" aria-label="放大查看30 日宝箱 · 邀请横幅"><img src="media/w068.webp" width="460" height="818" alt="30 日宝箱 · 邀请横幅" loading="lazy" decoding="async"></a>
+    <figcaption>30 日宝箱 · 邀请横幅</figcaption>
+  </figure>
+  <figure>
+    <a href="media/w028.webp" aria-label="放大查看30 日宝箱 · 奖励预览"><img src="media/w069.webp" width="460" height="818" alt="30 日宝箱 · 奖励预览" loading="lazy" decoding="async"></a>
+    <figcaption>30 日宝箱 · 奖励预览</figcaption>
+  </figure>
+  <figure>
+    <a href="media/w029.webp" aria-label="放大查看七日任务"><img src="media/w070.webp" width="460" height="940" alt="七日任务" loading="lazy" decoding="async"></a>
+    <figcaption>七日任务</figcaption>
+  </figure>
+  <figure>
+    <a href="media/w037.webp" aria-label="放大查看砸金蛋"><img src="media/w078.webp" width="460" height="818" alt="砸金蛋" loading="lazy" decoding="async"></a>
+    <figcaption>砸金蛋</figcaption>
+  </figure>
+</div>
+</details>
+<details class="ui-drawer"><summary>会员体系与图标<small>3 张</small></summary>
+<div class="plates cocos-plates screens">
+  <figure>
+    <a href="media/w031.webp" aria-label="放大查看VIP 等级卡"><img src="media/w072.webp" width="209" height="1000" alt="VIP 等级卡" loading="lazy" decoding="async"></a>
+    <figcaption>VIP 等级卡</figcaption>
+  </figure>
+  <figure>
+    <a href="media/w032.webp" aria-label="放大查看VIP 权益与任务"><img src="media/w073.webp" width="373" height="1000" alt="VIP 权益与任务" loading="lazy" decoding="async"></a>
+    <figcaption>VIP 权益与任务</figcaption>
+  </figure>
+  <figure>
+    <a href="media/w030.webp" aria-label="放大查看任务图标与会员等级徽章"><img src="media/w071.webp" width="460" height="818" alt="任务图标与会员等级徽章" loading="lazy" decoding="async"></a>
+    <figcaption>任务图标与会员等级徽章</figcaption>
+  </figure>
+</div>
+</details>
+<details class="ui-drawer"><summary>推广邀请与站内邮件<small>5 张</small></summary>
+<div class="plates cocos-plates screens">
+  <figure>
+    <a href="media/w034.webp" aria-label="放大查看代理邀请 · 等级进度"><img src="media/w075.webp" width="460" height="818" alt="代理邀请 · 等级进度" loading="lazy" decoding="async"></a>
+    <figcaption>代理邀请 · 等级进度</figcaption>
+  </figure>
+  <figure>
+    <a href="media/w035.webp" aria-label="放大查看邀请转盘"><img src="media/w076.webp" width="460" height="792" alt="邀请转盘" loading="lazy" decoding="async"></a>
+    <figcaption>邀请转盘</figcaption>
+  </figure>
+  <figure>
+    <a href="media/w033.webp" aria-label="放大查看代理佣金 · 提现"><img src="media/w074.webp" width="460" height="816" alt="代理佣金 · 提现" loading="lazy" decoding="async"></a>
+    <figcaption>代理佣金 · 提现</figcaption>
+  </figure>
+  <figure>
+    <a href="media/w036.webp" aria-label="放大查看邀请海报与分享渠道"><img src="media/w077.webp" width="460" height="818" alt="邀请海报与分享渠道" loading="lazy" decoding="async"></a>
+    <figcaption>邀请海报与分享渠道</figcaption>
+  </figure>
+  <figure>
+    <a href="media/w038.webp" aria-label="放大查看站内邮件"><img src="media/w079.webp" width="460" height="818" alt="站内邮件" loading="lazy" decoding="async"></a>
+    <figcaption>站内邮件</figcaption>
+  </figure>
+</div>
+</details>
+</section>
+<section class="spread" id="banners"><h2>活动 Banner</h2>
+<p class="spread-intro">19 张葡语横幅沿用同一版式，左侧呈现活动名称与奖励金额，右侧用角色或道具区分活动。</p>
+<div class="plates cocos-plates banners">
+  <figure>
+    <a href="media/w002.webp" aria-label="放大查看推广返佣"><img src="media/w043.webp" width="460" height="160" alt="推广返佣" loading="lazy" decoding="async"></a>
+    <figcaption>推广返佣</figcaption>
+  </figure>
+  <figure>
+    <a href="media/w003.webp" aria-label="放大查看VIP 会员"><img src="media/w044.webp" width="460" height="160" alt="VIP 会员" loading="lazy" decoding="async"></a>
+    <figcaption>VIP 会员</figcaption>
+  </figure>
+  <figure>
+    <a href="media/w004.webp" aria-label="放大查看邀请宝箱"><img src="media/w045.webp" width="460" height="160" alt="邀请宝箱" loading="lazy" decoding="async"></a>
+    <figcaption>邀请宝箱</figcaption>
+  </figure>
+  <figure>
+    <a href="media/w005.webp" aria-label="放大查看集字转盘"><img src="media/w046.webp" width="460" height="160" alt="集字转盘" loading="lazy" decoding="async"></a>
+    <figcaption>集字转盘</figcaption>
+  </figure>
+  <figure>
+    <a href="media/w006.webp" aria-label="放大查看社区订阅"><img src="media/w047.webp" width="460" height="160" alt="社区订阅" loading="lazy" decoding="async"></a>
+    <figcaption>社区订阅</figcaption>
+  </figure>
+  <figure>
+    <a href="media/w007.webp" aria-label="放大查看锦标赛排行"><img src="media/w048.webp" width="460" height="160" alt="锦标赛排行" loading="lazy" decoding="async"></a>
+    <figcaption>锦标赛排行</figcaption>
+  </figure>
+  <figure>
+    <a href="media/w008.webp" aria-label="放大查看邀请转盘"><img src="media/w049.webp" width="460" height="160" alt="邀请转盘" loading="lazy" decoding="async"></a>
+    <figcaption>邀请转盘</figcaption>
+  </figure>
+  <figure>
+    <a href="media/w009.webp" aria-label="放大查看红包雨"><img src="media/w050.webp" width="460" height="160" alt="红包雨" loading="lazy" decoding="async"></a>
+    <figcaption>红包雨</figcaption>
+  </figure>
+  <figure>
+    <a href="media/w010.webp" aria-label="放大查看每日签到"><img src="media/w051.webp" width="460" height="160" alt="每日签到" loading="lazy" decoding="async"></a>
+    <figcaption>每日签到</figcaption>
+  </figure>
+  <figure>
+    <a href="media/w011.webp" aria-label="放大查看30 日宝箱"><img src="media/w052.webp" width="460" height="160" alt="30 日宝箱" loading="lazy" decoding="async"></a>
+    <figcaption>30 日宝箱</figcaption>
+  </figure>
+  <figure>
+    <a href="media/w012.webp" aria-label="放大查看七日签到"><img src="media/w053.webp" width="460" height="160" alt="七日签到" loading="lazy" decoding="async"></a>
+    <figcaption>七日签到</figcaption>
+  </figure>
+  <figure>
+    <a href="media/w013.webp" aria-label="放大查看砸金蛋"><img src="media/w054.webp" width="460" height="160" alt="砸金蛋" loading="lazy" decoding="async"></a>
+    <figcaption>砸金蛋</figcaption>
+  </figure>
+  <figure>
+    <a href="media/w014.webp" aria-label="放大查看七日任务"><img src="media/w055.webp" width="460" height="160" alt="七日任务" loading="lazy" decoding="async"></a>
+    <figcaption>七日任务</figcaption>
+  </figure>
+  <figure>
+    <a href="media/w015.webp" aria-label="放大查看每日奖励"><img src="media/w056.webp" width="460" height="160" alt="每日奖励" loading="lazy" decoding="async"></a>
+    <figcaption>每日奖励</figcaption>
+  </figure>
+  <figure>
+    <a href="media/w016.webp" aria-label="放大查看每周奖励"><img src="media/w057.webp" width="460" height="160" alt="每周奖励" loading="lazy" decoding="async"></a>
+    <figcaption>每周奖励</figcaption>
+  </figure>
+  <figure>
+    <a href="media/w017.webp" aria-label="放大查看每月奖励"><img src="media/w058.webp" width="460" height="160" alt="每月奖励" loading="lazy" decoding="async"></a>
+    <figcaption>每月奖励</figcaption>
+  </figure>
+  <figure>
+    <a href="media/w018.webp" aria-label="放大查看连续充值"><img src="media/w059.webp" width="460" height="160" alt="连续充值" loading="lazy" decoding="async"></a>
+    <figcaption>连续充值</figcaption>
+  </figure>
+  <figure>
+    <a href="media/w019.webp" aria-label="放大查看累计充值"><img src="media/w060.webp" width="460" height="160" alt="累计充值" loading="lazy" decoding="async"></a>
+    <figcaption>累计充值</figcaption>
+  </figure>
+  <figure>
+    <a href="media/w020.webp" aria-label="放大查看免费转盘"><img src="media/w061.webp" width="460" height="160" alt="免费转盘" loading="lazy" decoding="async"></a>
+    <figcaption>免费转盘</figcaption>
+  </figure>
+</div>
+</section>
+<section class="spread" id="store"><h2>商店宣传图</h2>
+<p class="spread-intro">五张 Google Play 竖版宣传图以手机画面为中心，让角色和道具延伸到画框外。</p>
+<div class="plates cocos-plates store">
+  <figure>
+    <a href="media/w021.webp" aria-label="放大查看灵蛇与金蛋"><img src="media/w062.webp" width="460" height="818" alt="灵蛇与金蛋" loading="lazy" decoding="async"></a>
+    <figcaption>灵蛇与金蛋</figcaption>
+  </figure>
+  <figure>
+    <a href="media/w022.webp" aria-label="放大查看金虎与元宝"><img src="media/w063.webp" width="460" height="818" alt="金虎与元宝" loading="lazy" decoding="async"></a>
+    <figcaption>金虎与元宝</figcaption>
+  </figure>
+  <figure>
+    <a href="media/w023.webp" aria-label="放大查看金龙与舞球"><img src="media/w064.webp" width="460" height="818" alt="金龙与舞球" loading="lazy" decoding="async"></a>
+    <figcaption>金龙与舞球</figcaption>
+  </figure>
+  <figure>
+    <a href="media/w024.webp" aria-label="放大查看玉兔与福袋"><img src="media/w065.webp" width="460" height="818" alt="玉兔与福袋" loading="lazy" decoding="async"></a>
+    <figcaption>玉兔与福袋</figcaption>
+  </figure>
+  <figure>
+    <a href="media/w025.webp" aria-label="放大查看神殿与宝石"><img src="media/w066.webp" width="460" height="818" alt="神殿与宝石" loading="lazy" decoding="async"></a>
+    <figcaption>神殿与宝石</figcaption>
+  </figure>
+</div>
+</section>
+<div class="case-end"><a href="index.html#yiqu-projects">返回逸趣网络作品</a><a href="yiqu-design-system.html">下一个项目 · Variables 与组件管理</a></div>
+</main>
+<footer>许驰 · 游戏界面设计师　<a href="https://www.zcool.com.cn/u/13772792">站酷作品集</a></footer><dialog class="viewer" aria-label="查看设计稿"><div class="viewer-bar"><span class="viewer-title"></span><a class="viewer-original" href="#">打开原图</a><button type="button" class="viewer-close" autofocus>关闭</button></div><div class="viewer-canvas"><img alt=""></div><div class="viewer-controls"><button type="button" data-step="-1">上一张</button><span class="viewer-position" aria-live="polite"></span><button type="button" data-step="1">下一张</button></div></dialog><script src="case-viewer.js" defer></script>
+</body></html>

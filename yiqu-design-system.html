@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Figma Variables 与组件管理 · 许驰</title>
+<meta name="description" content="许驰在逸趣网络搭建多品牌变量体系、管理主组件与交付研发规格的设计案例。">
+<link rel="stylesheet" href="typography.css"><link rel="stylesheet" href="casebook.css"><link rel="stylesheet" href="design-system.css">
+</head><body>
+<nav><strong><a href="index.html">许驰 / Portfolio</a></strong><a href="index.html#work">作品</a><a href="index.html#career">履历</a><a href="index.html#contact">联系</a></nav>
+<main class="portfolio-page casebook system-case">
+<header class="case-intro"><a class="backlink" href="index.html#yiqu-projects">返回逸趣网络作品</a>
+<div class="case-heading"><p class="byline">逸趣网络 <i>/</i> 主美</p><h1>Figma Variables 与组件管理</h1>
+<p class="dek">在逸趣担任主美期间，我搭建了多品牌 Figma Variables 框架，把导航、图标和列表整理成团队可复用的组件。设计师可以在同一套页面上验证主题，研发也能从同一份规格核对尺寸和状态。</p></div></header>
+<nav class="case-chapters" aria-label="案例章节"><a href="#variables">变量体系</a><a href="#components">组件管理</a><a href="#application">页面验证</a></nav>
+<div class="theme-demo"><div><h2 class="demo-title">切换品牌主题</h2>
+<p>切换下方三种主题，观察同一套分类导航和排行榜。按钮位置与信息顺序相同，卡片底色和选中态随主题变化。</p>
+<fieldset class="theme-choices"><legend class="visually-hidden">选择设计稿主题</legend><label style="--swatch:#367853"><input class="visually-hidden" type="radio" name="theme" value="green" checked><span>绿色</span></label><label style="--swatch:#4477b2"><input class="visually-hidden" type="radio" name="theme" value="blue"><span>蓝色</span></label><label style="--swatch:#805498"><input class="visually-hidden" type="radio" name="theme" value="purple"><span>紫色</span></label></fieldset></div>
+<div class="plates theme-panels"><figure class="sample-green"><a href="media/w091.webp" aria-label="放大查看绿色主题"><img src="media/w091.webp" alt="实时排行榜在绿色主题下的同位置设计稿"></a><figcaption>绿色主题 · 分类导航与实时排行榜</figcaption></figure>
+<figure class="sample-blue"><a href="media/w090.webp" aria-label="放大查看蓝色主题"><img src="media/w090.webp" alt="实时排行榜在蓝色主题下的同位置设计稿"></a><figcaption>蓝色主题 · 分类导航与实时排行榜</figcaption></figure>
+<figure class="sample-purple"><a href="media/w092.webp" aria-label="放大查看紫色主题"><img src="media/w092.webp" alt="实时排行榜在紫色主题下的同位置设计稿"></a><figcaption>紫色主题 · 分类导航与实时排行榜</figcaption></figure></div></div>
+<section id="variables" class="spread"><h2>按用途管理变量</h2><p class="spread-intro">我先整理颜色、圆角、间距和文字的基础值，再按界面用途建立语义变量。以首页为例，页面背景、卡片背景和排行榜强调文字各有自己的用途。切换主题时，组件继续引用同一个用途，由主题决定具体取值。</p>
+<div class="plates system-figures">
+<figure class="wide">
+<a href="media/w093.webp" aria-label="放大查看同一项语义变量在不同主题中的取值"><img src="media/w093.webp" alt="同一项语义变量在不同主题中的取值" loading="lazy" decoding="async"></a>
+<figcaption><strong>同一项语义变量在不同主题中的取值</strong><span>首页背景与选中底色随主题调整。热榜固定引用橙色 400，冷榜固定引用蓝色 400，玩家在不同主题下仍能认出同一种状态。</span></figcaption>
+</figure></div></section>
+<section id="components" class="spread"><h2>从主组件到研发规格</h2><p class="spread-intro">我把侧栏拆成导航行、厂商行和列表。导航行可配置标签、图标、展开状态和未读提示。厂商行复用同一结构，名单与排序集中维护，页面调用相应的实例。</p>
+<div class="plates system-figures">
+<figure class="wide">
+<a href="media/w086.webp" aria-label="放大查看一份厂商名单，多处调用"><img src="media/w086.webp" alt="一份厂商名单，多处调用" loading="lazy" decoding="async"></a>
+<figcaption><strong>一份厂商名单，多处调用</strong><span>增删厂商、调整排序或替换图标，都在源列表完成。页面调用关联实例，产品预览随源列表同步更新。</span></figcaption>
+</figure>
+<figure>
+<a href="media/w085.webp" aria-label="放大查看从图标库到分类导航"><img src="media/w085.webp" alt="从图标库到分类导航" loading="lazy" decoding="async"></a>
+<figcaption><strong>从图标库到分类导航</strong><span>分类项开放图标、名称和数量提示等属性。新增分类时复用主组件，在实例里替换内容。</span></figcaption>
+</figure>
+<figure>
+<a href="media/w087.webp" aria-label="放大查看侧栏主组件与研发验收规格"><img src="media/w087.webp" alt="侧栏主组件与研发验收规格" loading="lazy" decoding="async"></a>
+<figcaption><strong>侧栏主组件与研发验收规格</strong><span>厂商图标使用 20 × 20 px 容器，图形最长边为 18 px，保持比例并居中。厂商行高 40 px，图标和文字相隔 12 px。</span></figcaption>
+</figure></div></section>
+<section id="application" class="spread"><h2>回到真实页面验证</h2><p class="spread-intro">我用首页、搜索、登录和钱包四个流程核对组件状态。除了有内容的默认页面，也检查收起信息、搜索尚无记录和输入有误时，用户能看到什么、还能进行哪些操作。</p>
+<div class="plates system-figures">
+<figure>
+<a href="media/w088.webp" aria-label="放大查看首页 · 余额详情"><img src="media/w088.webp" alt="首页 · 余额详情" loading="lazy" decoding="async"></a>
+<figcaption><strong>首页 · 余额详情</strong><span>并排对照收起与展开状态，检查展开后新增信息的层级，以及收起入口的位置。</span></figcaption>
+</figure>
+<figure>
+<a href="media/w089.webp" aria-label="放大查看搜索 · 空状态"><img src="media/w089.webp" alt="搜索 · 空状态" loading="lazy" decoding="async"></a>
+<figcaption><strong>搜索 · 空状态</strong><span>搜索页尚无记录时，输入框和分类导航仍然可用，空状态提示放在结果区域。</span></figcaption>
+</figure>
+<figure>
+<a href="media/w084.webp" aria-label="放大查看登录 · 输入校验"><img src="media/w084.webp" alt="登录 · 输入校验" loading="lazy" decoding="async"></a>
+<figcaption><strong>登录 · 输入校验</strong><span>对照默认输入框与校验提示，检查用户能否直接定位需要修改的字段。</span></figcaption>
+</figure>
+<figure>
+<a href="media/w094.webp" aria-label="放大查看钱包 · 金额与操作状态"><img src="media/w094.webp" alt="钱包 · 金额与操作状态" loading="lazy" decoding="async"></a>
+<figcaption><strong>钱包 · 金额与操作状态</strong><span>对照有效与无效金额，核对输入提示与提交按钮的状态是否一致。</span></figcaption>
+</figure></div></section>
+<div class="case-end"><a href="index.html#yiqu-projects">返回逸趣网络作品</a><a href="yilu.html">下一个项目 · 沙特多人牌桌</a></div></main><footer>许驰 · 游戏界面设计师　<a href="https://www.zcool.com.cn/u/13772792">站酷作品集</a></footer><dialog class="viewer" aria-label="查看设计稿"><div class="viewer-bar"><span class="viewer-title"></span><a class="viewer-original" href="#">打开原图</a><button type="button" class="viewer-close" autofocus>关闭</button></div><div class="viewer-canvas"><img alt=""></div><div class="viewer-controls"><button type="button" data-step="-1">上一张</button><span class="viewer-position" aria-live="polite"></span><button type="button" data-step="1">下一张</button></div></dialog><script src="case-viewer.js" defer></script>
+</body></html>
