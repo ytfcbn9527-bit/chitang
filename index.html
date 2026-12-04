@@ -43,4 +43,28 @@
     <div class="preview-art farm-art"><img src="media/j039.jpg" alt="小游戏加载画面"  decoding="async"><img src="media/j038.jpg" alt="摇钱树玩法界面，中央是生长中的树，底部是工具和任务"  decoding="async"></div><div class="showcase-copy"><h3>种摇钱树与奖励活动</h3><p>小游戏场景 · 运营视觉</p><span class="case-link">查看项目解析</span></div></a></div>
 </details>
 </div></section>
-<section id="contact"><h2>联系我</h2><p>求职城市：武汉　期望薪资：20–25K</p><p><a href="mailto:372391418@qq.com">372391418@qq.com</a>　<a href="tel:13476830076">13476830076</a><br>微信　ytfcbn9527</p></section></main><footer>许驰 · 游戏界面设计师　<a href="https://www.zcool.com.cn/u/13772792">站酷作品集</a></footer></body></html>
+<section id="contact"><h2>联系我</h2><p>求职城市：武汉　期望薪资：20–25K</p><p><a href="mailto:372391418@qq.com">372391418@qq.com</a>　<a href="tel:13476830076">13476830076</a><br>微信　ytfcbn9527</p></section></main><footer>许驰 · 游戏界面设计师　<a href="https://www.zcool.com.cn/u/13772792">站酷作品集</a></footer><script id="gallery-warmup">
+(() => {
+  const slow = () => {
+    const c = navigator.connection;
+    return c?.saveData || ['slow-2g', '2g', '3g'].includes(c?.effectiveType);
+  };
+  const idle = cb => window.requestIdleCallback ? window.requestIdleCallback(cb) : window.setTimeout(cb, 600);
+  const previews = ['w091.webp', 'w047.webp', 'j328.jpg', 'w090.webp'];
+  function next() {
+    if (document.visibilityState !== 'visible' || slow()) return;
+    const file = previews.shift();
+    if (!file) return;
+    const img = document.querySelector('#work img[src="media/' + file + '"]');
+    if (img && !img.complete) {
+      img.setAttribute('fetchpriority', 'low');
+      img.loading = 'eager';
+    }
+    if (previews.length) window.setTimeout(() => idle(next), 400);
+  }
+  const start = () => window.setTimeout(() => idle(next), 800);
+  if (document.readyState === 'complete') start();
+  else window.addEventListener('load', start, { once: true });
+})();
+</script>
+</body></html>
