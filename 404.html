@@ -1,0 +1,12 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><title>打开作品集</title></head><body>
+<p>正在返回作品集的口令入口。</p>
+<script>
+const path = location.pathname;
+const marker = path.lastIndexOf('/view/');
+const parts = path.split('/');
+const root = marker >= 0 ? path.slice(0, marker + 1) : (parts.length > 2 ? '/' + parts[1] + '/' : '/');
+const target = new URL(root, location.origin);
+const page = marker >= 0 ? path.slice(marker + 6).split('/').slice(1).join('/') : parts[parts.length - 1];
+if (/^[\w-]+\.html$/.test(page) && page !== '404.html') target.searchParams.set('case', page);
+location.replace(target.href);
+</script></body></html>

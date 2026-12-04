@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<title>作品集 · 访客查看</title>
+<link rel="stylesheet" href="gate.css">
+<script defer src="gate.js"></script>
+</head>
+<body>
+<main id="gate">
+  <form id="unlock" method="post">
+    <h1>查看作品集</h1>
+    <p>请输入分享者提供的访问口令。</p>
+    <label for="pass">访问口令</label>
+    <div class="field">
+      <input id="pass" type="password" required autocomplete="off" autocapitalize="none" spellcheck="false">
+      <button type="button" id="reveal" aria-controls="pass" aria-pressed="false">显示</button>
+    </div>
+    <button id="open" type="submit">打开作品集</button>
+    <output id="status" role="status" aria-live="polite"></output>
+    <noscript>请在支持 JavaScript 的浏览器中打开。</noscript>
+  </form>
+</main>
+<div id="reader" hidden>
+  <div id="tools"><button id="lock" type="button">结束查看</button></div>
+  <iframe id="pages" title="作品集内容" referrerpolicy="no-referrer"></iframe>
+</div>
+</body>
+</html>
