@@ -3,8 +3,7 @@
   color: #a3afbc;
   font-weight: 400;
 }
-.profile-intro .featured-link,
-#weipai-projects .secondary-project-link {
+.profile-intro .featured-link {
   color: #265e96;
   font-weight: 600;
   text-decoration-thickness: 1px;
@@ -22,12 +21,7 @@
   margin-top: 6px;
 }
 #weipai-projects .company-projects {
-  gap: 8px;
-}
-#weipai-projects .secondary-project-link {
-  justify-self: start;
-  padding: 5px 2px;
-  font-size: 14px;
+  gap: 16px;
 }
 
 @media (min-width: 601px) {
@@ -85,3 +79,135 @@
 .board-result img { object-position: center 38.1%; }
 .board-promo img { object-position: center 28.2%; }
 .board-theme img { object-position: center 75%; }
+
+#weipai-projects .weipai-company {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 12px;
+  margin: 0;
+  padding: 0 3px 12px;
+  color: #26302c;
+  font-size: 18px;
+}
+.weipai-company small {
+  color: #5e655f;
+  font-weight: 500;
+}
+.weipai-other-works {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.weipai-project {
+  min-width: 0;
+  align-self: start;
+  border: 1px solid #dce4eb;
+  border-radius: 13px;
+}
+.weipai-cover-link {
+  display: block;
+  border-radius: 12px;
+  color: #253947;
+  text-decoration: none;
+}
+.weipai-cover {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2.3;
+  object-fit: cover;
+  border-radius: 12px 12px 0 0;
+  background: #edf1f5;
+}
+.weipai-project-text {
+  padding: 12px 15px 10px;
+}
+.weipai-project-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 3px 10px;
+}
+.weipai-project-title h3 {
+  margin: 0;
+  font-size: clamp(19px, 2.4vw, 25px);
+  line-height: 1.36;
+}
+.weipai-project-title small {
+  color: #50606e;
+  font-size: 13px;
+}
+.weipai-project-text p {
+  margin: 3px 0 0;
+  color: #4d5c66;
+  font-size: 15px;
+}
+.project-arrow {
+  color: #275f90;
+}
+.weipai-cover-link:hover h3 {
+  text-decoration: underline;
+  text-underline-offset: .16em;
+}
+.weipai-project .preview-strip {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 6px;
+  padding: 0 13px 13px;
+}
+.weipai-project .preview-strip figure {
+  position: relative;
+  min-width: 0;
+  margin: 0;
+}
+.weipai-project .preview-strip a {
+  display: block;
+  height: auto;
+  min-height: 44px;
+  padding: 0;
+  aspect-ratio: 1.55;
+  background: #e9edf1;
+  border-radius: 5px;
+  cursor: zoom-in;
+}
+.weipai-project:first-child .preview-strip a {
+  aspect-ratio: .75;
+}
+.weipai-project .preview-strip img {
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  object-fit: cover;
+}
+.weipai-project:first-child .preview-strip img {
+  object-position: center 28%;
+}
+.weipai-project .preview-strip figcaption {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  border: 0;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  overflow: hidden;
+}
+.weipai-archive .scope-note {
+  margin: 24px 0;
+}
+.weipai-archive .gallery-title {
+  margin: 24px 0 8px;
+  color: #2c4859;
+}
+.weipai-archive h2 small,
+.weipai-archive .gallery-title small {
+  margin-left: .3em;
+  color: #50606e;
+  font-size: 14px;
+  font-weight: 500;
+}
+@media (max-width: 600px) {
+  .weipai-other-works { grid-template-columns: 1fr; }
+  #weipai-projects .weipai-company { font-size: 16px; }
+}
