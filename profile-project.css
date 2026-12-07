@@ -214,16 +214,20 @@
 
 /* One compact disclosure keeps the main case in view. */
 .weipai-disclosure {
+  container: weipai-entry / inline-size;
   margin: 0;
   border: 0;
 }
+/* The project index also sets summary padding; keep this card's own gutter. */
+#work .weipai-disclosure > summary {
+  padding: 14px clamp(16px, 3.2vw, 24px);
+}
 .weipai-disclosure > summary {
-  display: flex;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
   align-items: center;
-  justify-content: space-between;
-  gap: 14px;
+  gap: 4px clamp(10px, 2.4vw, 22px);
   min-height: 64px;
-  padding: 12px clamp(12px, 2.5vw, 22px);
   list-style: none;
   cursor: pointer;
   color: #203a51;
@@ -258,7 +262,10 @@
 .works-action {
   display: inline-flex;
   align-items: center;
-  flex: none;
+  justify-content: center;
+  justify-self: end;
+  min-height: 44px;
+  white-space: nowrap;
   gap: 9px;
   padding: 8px 13px;
   border-radius: 7px;
@@ -280,8 +287,23 @@
 .weipai-disclosure[open] .when-open { display: inline; }
 .weipai-disclosure[open] .works-chevron { transform: translateY(2px) rotate(225deg); }
 .weipai-disclosure .weipai-other-works { margin-top: 14px; }
-@media (max-width: 480px) {
-  .weipai-disclosure > summary { gap: 8px; }
-  .works-counts { column-gap: 8px; font-size: 13px; }
-  .works-action { gap: 7px; padding: 8px 10px; font-size: 13px; }
+@container weipai-entry (max-width: 23.5rem) {
+  #work .weipai-disclosure > summary { padding-block: 11px; }
+  .weipai-disclosure > summary {
+    grid-template-areas: "title action" "counts counts";
+  }
+  .works-label { display: contents; }
+  .works-label > strong { grid-area: title; }
+  .works-counts {
+    grid-area: counts;
+    column-gap: 12px;
+    margin: 0;
+    font-size: 13px;
+  }
+  .works-action {
+    grid-area: action;
+    gap: 7px;
+    padding-inline: 11px;
+    font-size: 13px;
+  }
 }
