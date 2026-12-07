@@ -211,3 +211,77 @@
   .weipai-other-works { grid-template-columns: 1fr; }
   #weipai-projects .weipai-company { font-size: 16px; }
 }
+
+/* One compact disclosure keeps the main case in view. */
+.weipai-disclosure {
+  margin: 0;
+  border: 0;
+}
+.weipai-disclosure > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  min-height: 64px;
+  padding: 12px clamp(12px, 2.5vw, 22px);
+  list-style: none;
+  cursor: pointer;
+  color: #203a51;
+  background: #f0f6fc;
+  border: 1px solid #acc5db;
+  border-radius: 12px;
+}
+.weipai-disclosure > summary::-webkit-details-marker { display: none; }
+.weipai-disclosure > summary::marker { content: ""; }
+.weipai-disclosure > summary:hover { border-color: #5183ad; }
+.weipai-disclosure > summary:focus-visible {
+  outline: 3px solid #296aa3;
+  outline-offset: 3px;
+}
+.works-label { min-width: 0; }
+.works-label strong {
+  display: block;
+  font-size: clamp(16px, 2.2vw, 19px);
+  line-height: 1.4;
+}
+.works-counts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 14px;
+  margin-top: 2px;
+  color: #4a6072;
+  font-size: 14px;
+  line-height: 1.45;
+  font-weight: 450;
+}
+.works-counts > span { white-space: nowrap; }
+.works-action {
+  display: inline-flex;
+  align-items: center;
+  flex: none;
+  gap: 9px;
+  padding: 8px 13px;
+  border-radius: 7px;
+  color: white;
+  background: #285f91;
+  font-size: 14px;
+  line-height: 1.45;
+  font-weight: 650;
+}
+.works-chevron {
+  width: 7px;
+  height: 7px;
+  border: solid currentColor;
+  border-width: 0 1.7px 1.7px 0;
+  transform: translateY(-1.5px) rotate(45deg);
+}
+.weipai-disclosure .when-open,
+.weipai-disclosure[open] .when-closed { display: none; }
+.weipai-disclosure[open] .when-open { display: inline; }
+.weipai-disclosure[open] .works-chevron { transform: translateY(2px) rotate(225deg); }
+.weipai-disclosure .weipai-other-works { margin-top: 14px; }
+@media (max-width: 480px) {
+  .weipai-disclosure > summary { gap: 8px; }
+  .works-counts { column-gap: 8px; font-size: 13px; }
+  .works-action { gap: 7px; padding: 8px 10px; font-size: 13px; }
+}
