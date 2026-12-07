@@ -1,0 +1,87 @@
+/* The homepage pairs the role with one immediate route into the work. */
+.profile-intro .profile-divider {
+  color: #a3afbc;
+  font-weight: 400;
+}
+.profile-intro .featured-link,
+#weipai-projects .secondary-project-link {
+  color: #265e96;
+  font-weight: 600;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .24em;
+}
+.profile-intro .featured-link {
+  display: inline-block;
+  margin-top: 11px;
+  font-size: 15px;
+}
+#about .about-focus {
+  margin: 0;
+}
+#about .about-focus li + li {
+  margin-top: 6px;
+}
+#weipai-projects .company-projects {
+  gap: 8px;
+}
+#weipai-projects .secondary-project-link {
+  justify-self: start;
+  padding: 5px 2px;
+  font-size: 14px;
+}
+
+@media (min-width: 601px) {
+  #weipai-projects .showcase.sky,
+  #niuzanzan-projects .showcase.leaf {
+    display: grid;
+    grid-template-columns: minmax(0, .9fr) minmax(0, 1.35fr);
+    align-items: stretch;
+  }
+  #weipai-projects .showcase-copy,
+  #niuzanzan-projects .showcase-copy {
+    grid-area: 1 / 1;
+    align-self: center;
+    padding: clamp(20px, 3.2vw, 38px);
+  }
+  #weipai-projects .ball-art,
+  #niuzanzan-projects .farm-art {
+    grid-area: 1 / 2;
+    min-height: 180px;
+    aspect-ratio: 2;
+  }
+}
+@media (max-width: 600px) {
+  .profile-intro .featured-link {
+    font-size: 14px;
+    margin-top: 6px;
+  }
+}
+
+/* Show a single landscape screen from each original presentation board. */
+.ball-case .spread h2,
+.ball-case .archive h2 {
+  color: #285e94;
+}
+.ball-case .board-frame {
+  display: block;
+  position: relative;
+  width: 100%;
+  aspect-ratio: 2.16;
+  overflow: hidden;
+  padding: 0;
+  border-radius: 9px;
+  cursor: zoom-in;
+}
+.ball-case .board-frame img {
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-height: none;
+  object-fit: cover;
+}
+.board-play img { object-position: center 3.5%; }
+.board-result img { object-position: center 38.1%; }
+.board-promo img { object-position: center 28.2%; }
+.board-theme img { object-position: center 75%; }
